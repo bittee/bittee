@@ -4,8 +4,10 @@ Building deterministic systems software in Rust, logistics optimization engines,
 
 ### Featured Project — [PackOpt](https://packopt.xyz)
 [![bittee/packopt-mcp MCP server](https://glama.ai/mcp/servers/bittee/packopt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bittee/packopt-mcp)
+[![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/bittee-packopt/badge)](https://www.skillsdirectory.com/skills/bittee-packopt)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/bittee/packopt-mcp)
 [![Public APIs](https://img.shields.io/badge/publicapis.dev-Listed-111214)](https://publicapis.dev/resource/packopt/sswkmd6n)
+[![Dev Resources](https://img.shields.io/badge/devresourc.es-Listed-111214)](https://devresourc.es)
 [![SuperPublic](https://img.shields.io/badge/SuperPublic-Live-0F7652)](https://superpublic.org/tools/packopt)
 [![LibHunt](https://img.shields.io/badge/LibHunt-4%2F4%20Live-111214)](https://www.libhunt.com/r/packopt-mcp)
 
@@ -18,9 +20,9 @@ Deterministic pure-Rust 3D cartonization, multi-carrier 2027 DIM-weight rating (
 ### Open-Source PackOpt Repositories (MIT)
 | Repository | What it does |
 |---|---|
-| [`bittee/packopt-mcp`](https://github.com/bittee/packopt-mcp) | 8-tool Streamable HTTP Remote MCP server (`xyz.packopt/packopt` on Official MCP Registry, Glama Score `B`, MCPServers.org, `publicapis.dev`, `SuperPublic`, `LibHunt`) |
-| [`bittee/packopt-api-examples`](https://github.com/bittee/packopt-api-examples) | Zero-dependency `curl`, Python, Node.js, **Shopify CarrierService webhook**, **WooCommerce box-packer**, and Remote MCP starters |
+| [`bittee/packopt-mcp`](https://github.com/bittee/packopt-mcp) | 8-tool Streamable HTTP Remote MCP server & Agent Skill (`npx -y skills add bittee/packopt-mcp --skill packopt` · Skills Directory **Security Grade A 100/100** · Glama **Score B** · HOL **95/100 A** · 5 Awesome lists merged) |
+| [`bittee/packopt-api-examples`](https://github.com/bittee/packopt-api-examples) | Zero-dependency `curl`, Python, Node.js, **Shopify CarrierService webhook**, **WooCommerce box-packer**, **3PL Big & Bulky / Amazon FBA custom-catalog**, **n8n workflow**, and Remote MCP starters |
 | [`bittee/ups-2027-50lb-ahs-cliff-benchmark`](https://github.com/bittee/ups-2027-50lb-ahs-cliff-benchmark) | Zero-dependency Python CLI benchmarking Dec 21 UPS 50-lb AHS-Dim surcharge cliffs & right-sizing deltas |
-| [`bittee/eu-ppwr-art24-empty-space-audit`](https://github.com/bittee/eu-ppwr-art24-empty-space-audit) | Zero-dependency Python CLI for Regulation (EU) 2025/40 Art. 24 `<=50%` empty-space audits + exact-integer offline CI gate |
+| [`bittee/eu-ppwr-art24-empty-space-audit`](https://github.com/bittee/eu-ppwr-art24-empty-space-audit) | Zero-dependency Python CLI + **GitHub Action CI gate** for Regulation (EU) 2025/40 Art. 24 `<=50%` empty-space audits |
 
 Contact: `support@packopt.xyz`
