@@ -12,7 +12,7 @@ Building deterministic systems software in Rust, logistics optimization engines,
 [![LibHunt](https://img.shields.io/badge/LibHunt-4%2F4%20Live-111214)](https://www.libhunt.com/r/packopt-mcp)
 [![Agents.NET](https://img.shields.io/badge/Agents.NET-Live-0F7652)](https://agents.net/directory/3117)
 [![AI-Powered MCP](https://img.shields.io/badge/AI--Powered-MCP%20Live-111214)](https://ai-powered.com/mcp/packopt)
-[![Awesome Lists Merged](https://img.shields.io/badge/Awesome%20Lists-9%20Merged-0F7652)](https://github.com/toolsdk-ai/toolsdk-mcp-registry)
+[![Awesome Lists Merged](https://img.shields.io/badge/Awesome%20Lists-10%20Merged-0F7652)](https://github.com/toolsdk-ai/toolsdk-mcp-registry)
 
 Deterministic pure-Rust 3D cartonization, multi-carrier 2027 DIM-weight rating (UPS 50-lb AHS-Dim, FedEx, USPS Cubic, DHL, DPD, GLS, Royal Mail, InPost, Nova Poshta), GMA/EPAL Pallet Ti-Hi, 4×6 Zebra ZPL packing slips, and EU PPWR Art. 24 (`<=50%` empty-space) compliance — verified across **1,297,288 real-SKU orders (`972,681` full 3D solves in `17.68 s` on 16 vCPUs, `98 MB` peak RAM, `0` invariant failures)** — including all **98,644** unmodified Kaggle Olist orders (`375K–602K` orders/sec, `20–31 µs` p50) and **1,000,000** multi-item US baskets (`17.43%` / `$8.86M` net savings).
 
